@@ -1,5 +1,7 @@
 # Nota Justa para Google Forms
 
+**Más información:** https://facilo.es/trabajos/nota-justa/
+
 **La nota real de tus tests de Google Forms.** Google Forms no resta los fallos: un fallo vale 0, igual que una pregunta en blanco. Nota Justa vuelve a puntuar el cuestionario con la penalización de tu examen (−1/3, −1/4 o tu propia regla) y escribe la nota corregida en Forms, para que tus alumnos vean su nota real sobre 10 cuando publicas las calificaciones.
 
 Web, instalación y ayuda: **https://notajusta.facilo.es**
