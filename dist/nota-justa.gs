@@ -692,7 +692,7 @@ var Engine = (function () {
   }
 
   // ---- F11 what Free includes ----
-  // No response or form limit (Alfa, P0081): Free gets −1/3, −1/4 and a custom fraction, on a 0–10 scale.
+  // No response or form limit (P0081): Free gets −1/3, −1/4 and a custom fraction, on a 0–10 scale.
   function canUseRule(rule, pro) { return !!pro || !!FREE_RULES[rule]; }
 
   // ---- F12 licence ----
